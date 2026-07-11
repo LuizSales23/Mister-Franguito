@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mister Franguito — Frango Frito Artesanal em Salvador</title>
+  <meta name="description" content="O frango frito mais crocante da cidade! Experimente nossos combos artesanais, porções e molhos especiais. Peça pelo WhatsApp e retire ou receba em casa.">
+  <meta name="keywords" content="frango frito, Salvador, delivery, frango artesanal, Mister Franguito, Plataforma, comida delivery, frango crocante">
+  <meta name="author" content="Mister Franguito">
+  <meta name="theme-color" content="#FF7D29">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mister Franguito — Frango Frito Artesanal">
+  <meta property="og:description" content="O frango frito mais crocante da cidade. Peça já pelo WhatsApp!">
+  <meta property="og:url" content="https://misterfranguito.com.br">
+  <meta property="og:image" content="assets/images/logo/Mr_franguito.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mister Franguito — Frango Frito Artesanal">
+  <meta name="twitter:description" content="O frango frito mais crocante da cidade. Peça já pelo WhatsApp!">
+  <meta name="twitter:image" content="assets/images/logo/Mr_franguito.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo/Mr_franguito.png">
+  <link rel="apple-touch-icon" href="assets/images/logo/Mr_franguito.png">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <link rel="stylesheet" href="css/whatsapp.css">
+  <link rel="stylesheet" href="css/institucional.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+
+  <header class="header">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand logo" href="#">
+          <img src="assets/images/logo/Mr_franguito.png" alt="Mister Franguito">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuMobile" aria-controls="menuMobile" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuDesktop">
+          <ul class="navbar-nav ms-auto" aria-label="Navegação principal">
+            <li class="nav-item"><a class="nav-link" href="#cardapio">Cardápio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#como-funciona">Como funciona</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          </ul>
+          <a href="#cardapio" class="btn-peca">Peça Agora</a>
+        </div>
+
+        <button class="cart-toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-label="Abrir carrinho">
+          <svg class="cart-toggle__icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge" aria-hidden="true">0</span>
+          <span class="visually-hidden" id="cartAnnouncer" aria-live="polite"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="menuMobile" aria-labelledby="menuMobileLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="menuMobileLabel">Mister Franguito</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#cardapio">Cardápio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#como-funciona">Como funciona</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+        <a href="#cardapio" class="btn-peca">Peça Agora</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-5 hero-content">
+          <h1 class="hero-title">O frango frito<br>mais crocante da cidade</h1>
+          <p class="hero-desc">Ingredientes selecionados, tempero exclusivo e aquele crocante que você ama. Pediu, comeu, sorriu.</p>
+          <div class="hero-actions">
+            <a href="#cardapio" class="btn-cta btn-cta--primary">Peça Agora</a>
+            <a href="#cardapio" class="btn-cta btn-cta--outline">Ver Cardápio</a>
+          </div>
+        </div>
+        <div class="col-lg-7 hero-image-col">
+          <div class="hero-image">
+            <img src="assets/images/produtos/hero gif.gif" alt="Frango frito artesanal Mister Franguito">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section best-sellers" id="mais-vendidos">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-header__title">Os Favoritos da Casa</h2>
+        <p class="section-header__sub">Os pedidos mais amados pelos nossos clientes. Experimente você também!</p>
+      </header>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <article class="card-product" data-id="combo-1" data-name="Combo 1" data-price="42.00">
+            <div class="card-product__image">
+              <img src="assets/images/produtos/Combo 1.png" alt="Combo 1" loading="lazy">
+            </div>
+            <div class="card-product__body">
+              <h3 class="card-product__name">Combo 1</h3>
+              <p class="card-product__desc">500g de Coxinha da Asa Empanada, Batata Frita e Molhos</p>
+              <span class="card-product__price">R$&nbsp;42,00</span>
+              <button class="card-product__btn" type="button" data-add-cart>Adicionar ao Carrinho</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-6">
+          <article class="card-product" data-id="combo-2" data-name="Combo 2" data-price="46.00">
+            <div class="card-product__image">
+              <img src="assets/images/produtos/combo 2.jpg" alt="Combo 2" loading="lazy">
+            </div>
+            <div class="card-product__body">
+              <h3 class="card-product__name">Combo 2</h3>
+              <p class="card-product__desc">500g de Filé Sassami Empanado, Batata Frita e Molhos</p>
+              <span class="card-product__price">R$&nbsp;46,00</span>
+              <button class="card-product__btn" type="button" data-add-cart>Adicionar ao Carrinho</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cardapio" id="cardapio">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-header__title">Cardápio</h2>
+        <p class="section-header__sub">Escolha sua categoria e monte o pedido do seu jeito.</p>
+      </header>
+
+      <nav class="categoria-nav" aria-label="Filtrar por categoria"></nav>
+
+      <div class="row g-4" id="cardapioGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       COMO FUNCIONA
+       ============================================ -->
+  <section class="section como-funciona institucional-section" id="como-funciona">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-header__title">Como Funciona</h2>
+        <p class="section-header__sub">Fazer seu pedido é rápido e fácil.</p>
+      </header>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-card__icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <path d="M9 15l2 2 4-4"/>
+            </svg>
+          </span>
+          <span class="step-card__num">1</span>
+          <h3 class="step-card__title">Escolha seus produtos</h3>
+          <p class="step-card__desc">Navegue pelo cardápio e adicione seus itens favoritos ao carrinho.</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-card__icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+          </span>
+          <span class="step-card__num">2</span>
+          <h3 class="step-card__title">Monte seu pedido</h3>
+          <p class="step-card__desc">Revise os produtos, informe seus dados e escolha a forma de entrega.</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-card__icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </span>
+          <span class="step-card__num">3</span>
+          <h3 class="step-card__title">Receba ou retire</h3>
+          <p class="step-card__desc">Envie o pedido pelo WhatsApp e aguarde a confirmação do Mister Franguito.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SOBRE
+       ============================================ -->
+  <section class="section sobre institucional-section" id="sobre">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-header__title">Sobre o Mister Franguito</h2>
+      </header>
+
+      <div class="sobre-grid">
+        <div class="sobre-texto">
+          <p>O Mister Franguito é especializado em frango frito artesanal, preparado com ingredientes selecionados e servido sempre fresquinho. Nosso objetivo é oferecer sabor, qualidade e um atendimento rápido para quem deseja uma excelente refeição, seja no delivery ou na retirada no local.</p>
+        </div>
+        <div class="sobre-imagem">
+          <img src="assets/images/logo/Mr_franguito.png" alt="Sobre o Mister Franguito" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTATO
+       ============================================ -->
+  <section class="section contato institucional-section" id="contato">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-header__title">Entre em Contato</h2>
+      </header>
+
+      <div class="contato-grid">
+        <div class="contato-card">
+          <span class="contato-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </span>
+          <h3 class="contato-card__title">Endereço</h3>
+          <div class="contato-card__info">
+            <p id="contatoEndereco">Carregando...</p>
+          </div>
+        </div>
+
+        <div class="contato-card">
+          <span class="contato-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </span>
+          <h3 class="contato-card__title">WhatsApp</h3>
+          <div class="contato-card__info">
+            <p id="contatoWhatsapp">Carregando...</p>
+          </div>
+          <button class="contato-card__btn" type="button" data-whatsapp-btn>Conversar no WhatsApp</button>
+        </div>
+
+        <div class="contato-card">
+          <span class="contato-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="3" ry="3"/>
+              <circle cx="12" cy="12" r="4"/>
+              <line x1="18" y1="8" x2="18.01" y2="8"/>
+            </svg>
+          </span>
+          <h3 class="contato-card__title">Instagram</h3>
+          <div class="contato-card__info">
+            <p id="contatoInstagram">Carregando...</p>
+          </div>
+          <button class="contato-card__btn" type="button" data-instagram-btn>Abrir Instagram</button>
+        </div>
+
+        <div class="contato-card">
+          <span class="contato-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </span>
+          <h3 class="contato-card__title">Horário</h3>
+          <div class="contato-card__info" id="contatoHorario"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       MAPA
+       ============================================ -->
+  <section class="section mapa institucional-section" id="mapa">
+    <div class="container">
+      <header class="section-header">
+        <h2 class="section-header__title">Localização</h2>
+        <p class="section-header__sub">Venha nos visitar ou peça pelo delivery.</p>
+      </header>
+
+      <div class="mapa-wrapper" id="mapaWrapper"></div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="footer-brand__logo" href="#">
+            <img src="assets/images/logo/Mr_franguito.png" alt="Mister Franguito" loading="lazy">
+          </a>
+          <p class="footer-brand__desc">O frango frito mais crocante da cidade. Ingredientes selecionados, tempero exclusivo e aquele sabor que você ama.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__title">Cardápio</h3>
+          <nav class="footer-links" aria-label="Links do cardápio">
+            <a href="#cardapio">Combos</a>
+            <a href="#cardapio">Porções</a>
+            <a href="#cardapio">Molhos</a>
+            <a href="#cardapio">Bebidas</a>
+          </nav>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__title">Contato</h3>
+          <div class="footer-contact">
+            <div class="footer-contact__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <a href="https://wa.me/5571981414079" target="_blank" rel="noopener">(71) 9 8141-4079</a>
+            </div>
+            <div class="footer-contact__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="3" ry="3"/>
+                <circle cx="12" cy="12" r="4"/>
+                <line x1="18" y1="8" x2="18.01" y2="8"/>
+              </svg>
+              <a href="https://instagram.com/mister.franguito.2021" target="_blank" rel="noopener">@mister.franguito.2021</a>
+            </div>
+            <div class="footer-contact__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Rua Chile, 320 — Plataforma, Salvador</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__title">Horário</h3>
+          <div class="footer-hours">
+            <span>Segunda: 16h–23h</span>
+            <span>Terça: <span class="fechado">Fechado</span></span>
+            <span>Quarta: 16h–23h</span>
+            <span>Quinta: 16h–23h</span>
+            <span>Sexta: 16h–23h</span>
+            <span>Sábado: 10h–23h</span>
+            <span>Domingo: 10h–23h</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <span class="footer-bottom__copy">&copy; 2026 Mister Franguito. Todos os direitos reservados.</span>
+      <div class="footer-bottom__social">
+        <a href="https://wa.me/5571981414079" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+        </a>
+        <a href="https://instagram.com/mister.franguito.2021" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="offcanvas offcanvas-end cart-offcanvas" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="cartOffcanvasLabel">Seu Carrinho</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+    </div>
+    <div class="offcanvas-body cart-body" id="cartBody"></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-footer__row">
+        <span class="cart-footer__label">Total</span>
+        <span class="cart-footer__value" id="cartTotal">R$ 0,00</span>
+      </div>
+      <button class="cart-footer__btn" type="button" aria-label="Finalizar pedido">Finalizar Pedido</button>
+    </div>
+  </div>
+
+  <div class="modal fade checkout-modal" id="checkoutModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Finalizar Pedido</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+
+          <div class="checkout-steps">
+            <span class="checkout-step__indicator" data-step="1">
+              <span class="checkout-step__num">1</span>
+              <span class="checkout-step__label">Dados</span>
+            </span>
+            <span class="checkout-step__line"></span>
+            <span class="checkout-step__indicator" data-step="2">
+              <span class="checkout-step__num">2</span>
+              <span class="checkout-step__label">Revisar</span>
+            </span>
+          </div>
+
+          <div class="checkout-panel" data-step="1">
+            <div class="checkout-field">
+              <label class="checkout-label" for="fieldNome">Nome <span class="checkout-required">*</span></label>
+              <input class="checkout-input" type="text" id="fieldNome" placeholder="Seu nome" required aria-describedby="errorNome">
+              <span class="checkout-error" data-error="nome" id="errorNome"></span>
+            </div>
+
+            <div class="checkout-field">
+              <label class="checkout-label" for="fieldTelefone">Telefone <span class="checkout-required">*</span></label>
+              <input class="checkout-input" type="tel" id="fieldTelefone" placeholder="(71) 9 9999-9999" required aria-describedby="errorTelefone">
+              <span class="checkout-error" data-error="telefone" id="errorTelefone"></span>
+            </div>
+
+            <div class="checkout-field">
+              <label class="checkout-label">Tipo de Pedido <span class="checkout-required">*</span></label>
+              <div class="checkout-radio-group" id="fieldTipo">
+                <label class="checkout-radio">
+                  <input type="radio" name="tipo" value="retirada" checked>
+                  <span>Retirada</span>
+                </label>
+                <label class="checkout-radio">
+                  <input type="radio" name="tipo" value="delivery">
+                  <span>Delivery</span>
+                </label>
+              </div>
+              <span class="checkout-error" data-error="tipo" id="errorTipo"></span>
+            </div>
+
+            <div class="checkout-address" id="addressFields" style="display:none">
+              <div class="checkout-field">
+                <label class="checkout-label" for="fieldEndereco">Endereço <span class="checkout-required">*</span></label>
+                <input class="checkout-input" type="text" id="fieldEndereco" placeholder="Rua, número" aria-describedby="errorEndereco">
+                <span class="checkout-error" data-error="endereco" id="errorEndereco"></span>
+              </div>
+              <div class="checkout-row">
+                <div class="checkout-field">
+                  <label class="checkout-label" for="fieldComplemento">Complemento</label>
+                  <input class="checkout-input" type="text" id="fieldComplemento" placeholder="Apto, bloco">
+                </div>
+                <div class="checkout-field">
+                  <label class="checkout-label" for="fieldBairro">Bairro <span class="checkout-required">*</span></label>
+                  <input class="checkout-input" type="text" id="fieldBairro" placeholder="Seu bairro" aria-describedby="errorBairro">
+                  <span class="checkout-error" data-error="bairro" id="errorBairro"></span>
+                </div>
+              </div>
+              <div class="checkout-field">
+                <label class="checkout-label" for="fieldReferencia">Ponto de referência</label>
+                <input class="checkout-input" type="text" id="fieldReferencia" placeholder="Próximo a...">
+              </div>
+            </div>
+
+            <div class="checkout-field">
+              <label class="checkout-label">Pagamento <span class="checkout-required">*</span></label>
+              <div class="checkout-radio-group" id="fieldPagamento">
+                <label class="checkout-radio">
+                  <input type="radio" name="pagamento" value="dinheiro" checked>
+                  <span>Dinheiro</span>
+                </label>
+                <label class="checkout-radio">
+                  <input type="radio" name="pagamento" value="pix">
+                  <span>PIX</span>
+                </label>
+                <label class="checkout-radio">
+                  <input type="radio" name="pagamento" value="debito">
+                  <span>Cartão de Débito</span>
+                </label>
+                <label class="checkout-radio">
+                  <input type="radio" name="pagamento" value="credito">
+                  <span>Cartão de Crédito</span>
+                </label>
+              </div>
+              <span class="checkout-error" data-error="pagamento" id="errorPagamento"></span>
+            </div>
+
+            <div class="checkout-field" id="fieldTroco" style="display:none">
+              <label class="checkout-label" for="fieldTrocoValor">Troco para</label>
+              <input class="checkout-input" type="text" id="fieldTrocoValor" placeholder="Valor da nota (ex: 100)">
+            </div>
+
+            <div class="checkout-pix-info" id="pixInfo" style="display:none">
+              As informações para pagamento via PIX serão enviadas após a confirmação do pedido.
+            </div>
+
+            <div class="checkout-field">
+              <label class="checkout-label" for="fieldObs">Observações</label>
+              <textarea class="checkout-input checkout-textarea" id="fieldObs" placeholder="Ex: sem cebola, molho separado..." rows="3"></textarea>
+            </div>
+
+            <button class="checkout-btn checkout-btn--primary" type="button" data-avancar aria-label="Continuar para revisão">Continuar</button>
+          </div>
+
+          <div class="checkout-panel" data-step="2" style="display:none">
+            <div class="checkout-resumo" id="checkoutResumo"></div>
+            <div class="checkout-resumo-dados" id="checkoutResumoDados"></div>
+            <div class="checkout-resumo-total" id="checkoutResumoTotal"></div>
+            <div class="checkout-resumo-actions">
+              <button class="checkout-btn" type="button" data-voltar aria-label="Voltar para dados">Voltar</button>
+              <button class="checkout-btn checkout-btn--primary" type="button" data-confirmar aria-label="Confirmar pedido e abrir WhatsApp">Confirmar e abrir WhatsApp</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/components/cardapio.js" defer></script>
+  <script src="js/components/cart.js" defer></script>
+  <script src="js/components/whatsapp.js" defer></script>
+  <script src="js/components/institucional.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
